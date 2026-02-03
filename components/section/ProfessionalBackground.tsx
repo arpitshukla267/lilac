@@ -40,7 +40,14 @@ export default function ProfessionalBackground() {
 
         <div className="max-w-md lg:max-w-2xl mx-auto border-t border-[#223614]">
           {backgroundData.map((item, index) => (
-            <div key={index} className="border-b border-[#223614] overflow-hidden">
+            <motion.div 
+              key={index} 
+              initial={{ opacity: 0, y: 50 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8, delay: 0.1 * index }}
+              className="border-b border-[#223614] overflow-hidden"
+            >
               <button
                 onClick={() => toggleItem(index)}
                 className="w-full py-3 md:py-4 lg:py-4 text-left flex items-center justify-between group"
@@ -75,7 +82,7 @@ export default function ProfessionalBackground() {
                   </motion.div>
                 )}
               </AnimatePresence>
-            </div>
+            </motion.div>
           ))}
         </div>
       </div>

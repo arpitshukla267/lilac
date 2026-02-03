@@ -32,7 +32,7 @@ export default function Specialties() {
           whileInView={{ y: 0, opacity: 1 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.8, ease: 'easeOut' }}
-          className="xl:text-5xl lg:text-4xl text-3xl text-[#223614] text-center xl:mb-16 lg:mb-14 md:mb-12 mb-8"
+          className="xl:text-5xl lg:text-4xl text-3xl text-[#223614] text-center xl:mb-16 lg:mb-14 md:mb-12 mb-8 py-4"
         >
           My Specialties
         </motion.h2>

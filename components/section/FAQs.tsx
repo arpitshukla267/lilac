@@ -50,8 +50,8 @@ export default function FAQs() {
         {/* Right Column - FAQs */}
         <div className="w-full md:w-[55%] lg:w-[60%] flex flex-col justify-center">
           <motion.h2
-            initial={{ opacity: 0, x: 50 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 50 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
             className="text-4xl md:text-4xl lg:text-6xl text-[#223614] mb-8 md:mb-12 font-medium text-left"
@@ -61,7 +61,14 @@ export default function FAQs() {
 
           <div className="space-y-0 border-t border-b border-[#223614]">
             {faqData.map((faq, index) => (
-              <div key={index} className="border-b border-[#223614] last:border-0 overflow-hidden">
+              <motion.div 
+                key={index}
+                initial={{ opacity: 0, y: 50 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.8, delay: 0.1 * index }}
+                className="border-b border-[#223614] last:border-0 overflow-hidden"
+              >
                 <button
                   onClick={() => toggleFAQ(index)}
                   className="w-full py-4 md:py-4 lg:py-6 text-left flex items-center justify-between group transition-colors duration-300"
@@ -97,7 +104,7 @@ export default function FAQs() {
                     </motion.div>
                   )}
                 </AnimatePresence>
-              </div>
+              </motion.div>
             ))}
           </div>
         </div>
