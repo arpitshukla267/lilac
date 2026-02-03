@@ -24,3 +24,43 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+@font-face {
+  font-family: 'gopher';
+  src: url('/fonts/GopherText-Medium.woff2') format('woff2'),
+       url('/fonts/GopherText-Medium.woff') format('woff');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'gopher';
+  src: url('/fonts/GopherText-Medium.woff2') format('woff2'),
+       url('/fonts/GopherText-Medium.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'gopher';
+  src: url('/fonts/GopherText-Medium.woff2') format('woff2'),
+       url('/fonts/GopherText-Medium.woff') format('woff');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'gopher';
+  src: url('/fonts/GopherText-Bold.woff2') format('woff2'),
+       url('/fonts/GopherText-Bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+.font-gopher {
+  font-family: 'gopher', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
