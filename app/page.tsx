@@ -11,6 +11,7 @@ import FAQs from '@/components/section/FAQs';
 import ProfessionalBackground from '@/components/section/ProfessionalBackground';
 import GetStarted from '@/components/section/GetStarted';
 import LetsChat_mobile from '@/components/section/LetsChat_mobile';
+import Footer from '@/components/section/Footer';
 
 export default function Page() {
   return (
@@ -42,6 +43,7 @@ export default function Page() {
       <div>
         <GetStarted />
       </div>
+      <Footer />
     </div>
   );
 }

@@ -90,7 +90,7 @@ export default function Header() {
         </div>
 
         {/* Logo/Title */}
-        <Link href="/" onClick={() => setIsOpen(false)} className="text-xl md:text-xl lg:text-2xl xl:text-4xl font-medium text-[#223614]">
+        <Link href="/" onClick={() => setIsOpen(false)} className="text-lg md:text-xl lg:text-2xl xl:text-4xl font-medium text-[#223614]">
           Lilac Template
         </Link>
         

@@ -8,7 +8,7 @@ export default function Hero() {
   return (
     <section className="w-full min-h-screen flex flex-col md:flex-row">
       {/* Left Column - Image */}
-      <div className="xl:w-[40%] md:w-[50%] w-full relative overflow-hidden px-8 md:px-12 lg:pl-16 pt-12 md:pt-0 lg:pt-8 flex flex-col justify-center">
+      <div className="xl:w-[40%] md:w-[50%] w-full relative overflow-hidden px-8 md:px-6 lg:pl-16 pt-32 md:pt-36 lg:pt-36 flex flex-col justify-center">
         <motion.div
           initial={{ y: '40%', opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
@@ -29,7 +29,7 @@ export default function Hero() {
       </div>
 
       {/* Right Column - Text and CTA */}
-      <div className="xl:w-[60%] md:w-[50%] w-full flex flex-col justify-center items-center px-12 md:px-12 lg:px-24 xl:px-32 text-center py-4 md:py-12 md:pb-8 md:-mt-24 font-gopher">
+      <div className="xl:w-[60%] md:w-[55%] w-full flex flex-col justify-center items-center px-6 md:px-12 lg:px-24 xl:px-32 text-center py-4 md:py-12 md:pb-8 md:mt-12 lg:-mt-24 font-gopher">
         <motion.h1
           initial={{ y: 100, opacity: 0 }}
           whileInView={{ y: 0, opacity: 1 }}
@@ -44,7 +44,7 @@ export default function Hero() {
           whileInView={{ y: 0, opacity: 1 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.8, ease: 'easeOut', delay: 0.2 }}
-          className="text-lg md:text-xl text-[#223614] mb-8 font-medium"
+          className="text-lg md:text-xl text-[#223614] mb-8 font-medium md:text-nowrap"
         >
           Therapy for Adults in Minneapolis, MN
         </motion.p>
